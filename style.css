@@ -1,0 +1,506 @@
+/* --- Reset & Basics --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+ul {
+    margin: -22px 20px -13px 40%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 13px;
+    list-style: none;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 15px;
+}
+
+
+.finandsearch {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+}
+.finandsearch p {
+  font-size: 28px;
+  font-weight: bold;
+}
+#search {
+    justify-content: center;
+    display: flex;
+    background-color: red;
+    padding: 14px;
+    border-radius: 50%;
+    color: white; 
+  border-style: none;}
+
+.icons {
+    margin-left: 80%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: -51px;
+}
+.icons a i {
+  color: #000;
+  font-size: 20px;
+}
+.probutton {
+  background-color: red;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+}
+
+
+
+.secondpart {
+  background-color: #3D7A81;
+  padding: 40px 20px;
+  text-align: center;
+}
+.imgbg {
+  margin-bottom: 20px;
+}
+h1 {
+  color: white;
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+/* --- Form --- */
+.formandbuttoms {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.form1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+}
+.form1 input {
+  border: none;
+  outline: none;
+  padding: 10px;
+}
+.searchButton {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 7px;
+  font-weight: bold;
+}
+.buttons {
+    display: grid
+;
+    grid-template-columns: repeat(5, auto);
+    gap: 10px;
+    justify-content: center;
+    max-width: 500px;
+    margin: auto;
+    margin-top: 15px;}
+
+
+.buttons button {
+  background-color: #3D7A81;
+  border: 2px solid white;
+  color: white;
+  padding: 6px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+}
+
+.buttons .roofing {
+  grid-column: 1 / -1; /* ينزله على صف جديد بالكامل */
+  justify-self: center; /* يخليه في النص */
+}
+
+
+
+.serviceicon {
+    margin: 29px 0px 0px 101px;
+    grid-template-columns: repeat(4, 1fr);
+    display: grid;
+    flex-wrap: wrap;
+    gap: 27px;
+    justify-content: center;
+    padding: 32px;
+  
+  }
+  main h2 {
+    margin: 0px 0px 0px 31%;
+    font-size: 41px;
+      }
+
+    
+.serviceicon a {
+  width: 130px;
+  background: #f3f3f3;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  color: #333;
+  text-decoration: none;
+}
+.banner {
+    height: 355px;
+    width: 15%;
+    background-color: rgba(211, 211, 211, 0.173);
+    border-radius: 40px;
+    margin: 40px; position: absolute;
+}
+.get{
+  font-weight: 700;
+}
+.for{
+  color:rgba(0, 0, 0, 0.63);
+}
+
+.popularprojects h2{
+  margin: 0px 40%;
+}
+
+.projectscontainer{
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-columns: repeat(2,auto);
+    grid-template-rows: repeat(3,auto);
+margin: 55px 40%;
+gap:20px 40px;
+}
+
+.project-card {
+    align-items: center;
+    display: flex;
+    gap: 10px 7px;}
+
+    .projects-list {
+    gap: 10px 457px;
+    margin: 55px 0px 2px 200px;
+    grid-template-columns: repeat(3, 235px);
+    grid-auto-flow: column;
+    display: grid;
+}
+.projectsheader h2 {
+    margin: 0px 40%;
+}
+
+.project{
+border: 3px solid lightgray;
+border-radius: 20px;
+}
+
+.advice-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 81px;
+    background-color: rgba(211, 211, 211, 0.455);
+}
+
+.advice {
+  border-radius: 8px;
+  padding: 10px;
+}
+.advice span{
+  color: #0000007e;
+}
+
+.how-it-works {
+    padding: 36px 0px 28px 1px;
+}
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 30px;
+}
+.step {
+  background: #eee;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  width: 250px;
+}
+.imgbg1{
+margin: 0px 50%;
+width: 50%;
+}
+.imgdiv {
+  background-color: #3D7A81;
+  height: 566px;
+}
+.growandbuttoms p{
+  font-size: 50px;
+  font-weight: bold;
+  color: white;
+}
+.learnmore{
+  border: 5px solid white;
+  border-radius: 15px;
+    color: white;
+    font-size: 43px;
+    padding: 35px;
+    background-color: #3D7A81; }
+
+
+.addbuisness {
+    border-radius: 15px;
+    color: white;
+    font-size: 43px;
+    padding: 35px;
+    background-color:rgba(255, 0, 0, 0.793) }
+
+.growandbuttoms {
+    padding: 2px;
+    margin: -297px 0px 297px 250px;
+}
+
+.getourapp {
+  background: #ffb6c13e;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  max-width: 1000px;
+  border-radius: 15px;
+}
+.twolinks a {
+  display: inline-block;
+  margin: 10px;
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.projectslast {
+    margin: 15px 0px 123px 40%;
+    FONT-VARIANT: JIS83;
+    grid-template-rows: repeat(2, 242px);
+    grid-template-columns: repeat(2, 261px);
+    grid-auto-flow: column;
+    display: grid;
+    gap: 10px 283px;
+}
+
+
+.projectlastsection{
+  border: 5px solid lightgray;
+}
+.projectslast button{
+  border: 5px solid black;
+}
+.footer {
+  background-color: #0d1117;
+  color: #e6e6e6;
+  font-family: 'Arial', sans-serif;
+  padding: 60px 40px;
+  font-size: 14px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #3a3f4b;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+}
+
+.footer-top .newsletter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-top .newsletter p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.footer-top button {
+  background-color: #ff4b4b;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-top .help p {
+  margin: 0;
+  font-weight: 300;
+  color: #c1c1c1;
+}
+.footer-top .help span {
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+.footer-middle {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.brand {
+  max-width: 250px;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#search2 {
+  color: red;
+  font-size: 20px;
+}
+
+.desc {
+  font-size: 13px;
+  color: #c1c1c1;
+  margin-bottom: 15px;
+}
+
+.social a {
+  color: #c1c1c1;
+  font-size: 18px;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+.social a:hover {
+  color: white;
+}
+
+.links-section {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.column {
+  min-width: 150px;
+}
+
+.column-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: white;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.column ul li {
+  margin-bottom: 8px;
+}
+
+.column ul li a {
+  color: #c1c1c1;
+  text-decoration: none;
+  font-size: 14px;
+}
+.column ul li a:hover {
+  text-decoration: underline;
+}
+
+.city-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.city-buttons button {
+  background-color: transparent;
+  border: 1px solid #444;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.city-buttons button:hover {
+  background-color: #2e2e2e;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #3a3f4b;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.footer-bottom strong {
+  color: white;
+}
+
+.payments i {
+  font-size: 24px;
+  color: #e6e6e6;
+  margin-left: 15px;
+}
+
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+  }
+  .form1 {
+    flex-direction: column;
+  }
+  .footer-middle {
+    flex-direction: column;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
